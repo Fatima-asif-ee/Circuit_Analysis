@@ -5,7 +5,7 @@ float calPower(float voltage, float current) {
 }
 
 float calPowerFromResistance(float current, float resistance) {
-    return current * current * resistance;
+    return (current * current) * resistance;
 }
 
 float calPowerFromVoltage(float voltage, float resistance) {
